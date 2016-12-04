@@ -6,7 +6,7 @@ Welcome to the PCSSProject_Group305_server wiki!
 Lobby, President draws 3 cards, Discard 1 card (president), Pass 2 cards to chancellor, Chancellor plays the policy-card.
 
 ### Christoffer: 
-Counter for faction, Server class UML.
+Counter for faction, counting amount of each faction, Server class UML.
 
 ### Ingrid:
 Vote, Failed Votes -> new random policy, Appoint chancellor (issues with functionality).
